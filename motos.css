@@ -1,0 +1,201 @@
+:root {
+    --vermelho: #e10600;
+    --preto: #0c0c0c;
+    --branco: #F5F5F5;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: var(--branco);
+    color: var(--preto);
+  }
+  
+  .logo{width: 50px;
+  top: 70px;}
+  
+  .lg{
+    position: absolute;
+    left: 70px;
+    top: 10px;
+    
+  }
+
+
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+  }
+  
+  header {
+    background: var(--preto);
+    color: var(--branco);
+    padding: 15px 0;
+  }
+  
+  header h1 {
+    font-size: 28px;
+  }
+  
+  header h1 span {
+    color: var(--vermelho);
+  }
+  
+  nav .menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 15px;
+    margin-top: 10px;
+    gap: 25px;
+  }
+  
+  nav .menu a {
+    text-decoration: none;
+    color: var(--branco);
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: background 0.3s;
+  }
+  
+  nav .menu a:hover {
+    background: var(--vermelho);
+    border-radius: 7px;
+  }
+  .container {
+    top: 1000px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.filtros {
+    position: fixed;
+    left: 4px;
+    flex: 1;
+    max-width: 250px;
+    background: #2B2B2B;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.filtros h3 {
+    margin-top: 0;
+    color: var(--cor-secundaria);
+}
+
+.filtros label {
+    display: block;
+    margin: 8px 0 4px;
+    font-weight: bold;
+}
+
+.filtros select,
+.filtros input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.filtros button {
+    background: var(--vermelho);
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 6px;
+}
+
+.filtros button:hover {
+    background: #2E8B57;
+}
+
+
+.produtos {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 10px;
+}
+
+.card-body h4 {
+    margin: 0 0 5px;
+    color: var(--cor-secundaria);
+}
+
+.preco {
+    color: var(--cor-principal);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+footer {
+  background: var(--preto);
+  color: var(--branco);
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+/* Responsividade */
+@media (max-width: 549px) {
+  nav .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
+
+/* Entre 550px e 1100px */
+@media (min-width: 550px) and (max-width: 1099px) {
+  .hero h2 {
+    font-size: 30px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+}
